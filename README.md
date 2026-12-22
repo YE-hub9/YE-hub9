@@ -1,35 +1,29 @@
 <div align="left">
 
-<img src="assets/hanyu-lab-header.svg" alt="Hanyu — Computer Science Student" width="100%" />
+<img src="assets/profile-header.svg" alt="Hanyu — Computer Science Student" width="100%" />
 
 ## Hi, I'm Hanyu.
 
-I'm a Computer Science student interested in programming, software development and how technology works.
+I'm a Computer Science student interested in programming, software development, and understanding how things work beneath the surface.
 
-I'm currently building my foundations step by step, learning through coursework, practice and small projects.
+I'm still at the beginning of the journey. Right now, I'm focused on building solid fundamentals through coursework, practice, and learning by doing.
 
-## What I'm learning
+## Current focus
 
-| Topic | Status |
-|:---|:---|
-| C | Building programming fundamentals |
-| Java | Planned next step |
-| Data structures & algorithms | Upcoming focus |
-| Projects | Learning by making small, practical things |
+- **C** — learning the fundamentals and practising problem-solving.
+- **Java** — next on my learning list.
+- **Data structures & algorithms** — a direction I plan to explore as my foundations grow.
 
-## What I'm working towards
+## This GitHub
 
-- Strengthening my programming fundamentals.
-- Getting more comfortable solving problems independently.
-- Turning what I learn into practical projects.
-- Exploring different areas of computer science.
+This is where I'll keep my learning notes, experiments, and projects as they take shape. I'd rather add things as I actually build them than fill the page with projects that don't exist yet.
 
-## Beyond coding
+## Outside computer science
 
-I'm also interested in Hip-Hop, music, games and visual storytelling.
+Hip-Hop, music, games, and anime are a big part of what I enjoy. I'm interested in the creativity and ideas behind them, too.
 
 ---
 
-<sub>Learning steadily. Building things. Staying curious.</sub>
+<sub>Still learning. Still figuring things out.</sub>
 
 </div>
