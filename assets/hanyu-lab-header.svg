@@ -1,25 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
-  <title id="title">Hanyu Lab — Learn, Build, Explore</title>
-  <desc id="desc">An editorial identity in warm ivory and cobalt blue for Hanyu's personal learning and creative space.</desc>
-  <rect width="1200" height="460" fill="#F5F3ED"/>
-  <rect x="0" y="0" width="18" height="460" fill="#315FAD"/>
+  <title id="title">Hanyu — Personal Profile</title>
+  <desc id="desc">An editorial magazine-inspired profile banner with warm paper, bold typography and restrained red accents.</desc>
+  <rect width="1200" height="460" fill="#F3F0E8"/>
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="68" y="58" fill="#34383E" font-size="17" letter-spacing="4">HANYU'S PERSONAL SPACE</text>
-    <text x="1130" y="58" text-anchor="end" fill="#77766F" font-size="14" letter-spacing="2">FIELD NOTES / 001</text>
-    <line x1="68" y1="82" x2="1132" y2="82" stroke="#D8D5CC" stroke-width="2"/>
-    <text x="64" y="224" fill="#252A32" font-size="112" font-weight="700" letter-spacing="-7">HANYU</text>
-    <text x="68" y="318" fill="#315FAD" font-size="112" font-weight="700" letter-spacing="-5">LAB.</text>
-    <text x="73" y="372" fill="#555A62" font-size="20" letter-spacing="3">LEARN. BUILD. EXPLORE.</text>
-    <g transform="translate(930 232)">
-      <rect x="-112" y="-112" width="224" height="224" fill="#315FAD"/>
-      <circle cx="0" cy="0" r="76" fill="none" stroke="#F5F3ED" stroke-width="2"/>
-      <circle cx="0" cy="0" r="48" fill="none" stroke="#B8C9E2" stroke-width="1.5"/>
-      <path d="M-112 0H112 M0-112V112 M-79-79L79 79 M79-79L-79 79" fill="none" stroke="#A9BEDD" stroke-width="1.5"/>
-      <circle cx="0" cy="0" r="10" fill="#F5F3ED"/>
-      <text x="0" y="150" text-anchor="middle" fill="#555A62" font-size="13" letter-spacing="2">IDEAS INTO PRACTICE</text>
+    <text x="66" y="48" fill="#242321" font-size="13" letter-spacing="3">HANYU / PERSONAL ARCHIVE</text>
+    <text x="1134" y="48" text-anchor="end" fill="#242321" font-size="13" letter-spacing="2">COMPUTER SCIENCE STUDENT</text>
+    <line x1="66" y1="68" x2="1134" y2="68" stroke="#242321" stroke-width="1.5"/>
+
+    <text x="54" y="222" fill="#20201E" font-family="Georgia, 'Times New Roman', serif" font-size="166" font-weight="700" letter-spacing="-11">HANYU</text>
+    <rect x="70" y="247" width="74" height="8" fill="#C83B2D"/>
+    <text x="70" y="296" fill="#242321" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-style="italic">Learning, making, figuring things out.</text>
+
+    <g transform="translate(930 220)">
+      <text x="0" y="-82" fill="#C83B2D" font-size="12" letter-spacing="3">NOTES FROM THE PROCESS</text>
+      <text x="0" y="-28" fill="#242321" font-family="Georgia, 'Times New Roman', serif" font-size="42">01</text>
+      <text x="70" y="-30" fill="#242321" font-size="15" letter-spacing="1.5">CODE &amp; COMPUTING</text>
+      <line x1="0" y1="-8" x2="204" y2="-8" stroke="#BDB8AE" stroke-width="1"/>
+      <text x="0" y="42" fill="#242321" font-family="Georgia, 'Times New Roman', serif" font-size="42">02</text>
+      <text x="70" y="40" fill="#242321" font-size="15" letter-spacing="1.5">MUSIC &amp; CULTURE</text>
+      <line x1="0" y1="62" x2="204" y2="62" stroke="#BDB8AE" stroke-width="1"/>
+      <text x="0" y="112" fill="#242321" font-family="Georgia, 'Times New Roman', serif" font-size="42">03</text>
+      <text x="70" y="110" fill="#242321" font-size="15" letter-spacing="1.5">GAMES &amp; STORIES</text>
     </g>
-    <line x1="68" y1="420" x2="1132" y2="420" stroke="#D8D5CC" stroke-width="2"/>
-    <text x="68" y="445" fill="#77766F" font-size="12" letter-spacing="2">COMPUTER SCIENCE · LEARNING IN PUBLIC</text>
-    <text x="1132" y="445" text-anchor="end" fill="#77766F" font-size="12" letter-spacing="2">2026 — PRESENT</text>
+
+    <text x="1110" y="164" fill="#C83B2D" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-style="italic">№ 01</text>
+    <text x="1110" y="190" text-anchor="end" fill="#6B675F" font-size="10" letter-spacing="2">ONGOING EDITION</text>
+
+    <line x1="66" y1="382" x2="1134" y2="382" stroke="#242321" stroke-width="1.5"/>
+    <text x="66" y="414" fill="#555149" font-size="12" letter-spacing="2">PROGRAMMING  /  IDEAS  /  EVERYDAY CURIOSITY</text>
+    <text x="1134" y="414" text-anchor="end" fill="#C83B2D" font-size="12" letter-spacing="2">LEARN IN PUBLIC — 2026</text>
+    <rect x="1122" y="432" width="12" height="12" fill="#C83B2D"/>
   </g>
 </svg>
