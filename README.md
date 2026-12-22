@@ -1,40 +1,35 @@
 <div align="left">
 
-<img src="assets/hanyu-lab-header.svg" alt="Hanyu Lab — Learn. Build. Explore." width="100%" />
+<img src="assets/hanyu-lab-header.svg" alt="Hanyu — Computer Science Student" width="100%" />
 
-<p align="right">
-  <sub>COMPUTER SCIENCE · PERSONAL LEARNING SPACE</sub>
-</p>
+## Hi, I'm Hanyu.
 
-## ABOUT
+I'm a Computer Science student interested in programming, software development and how technology works.
 
-Hi, I'm Hanyu — a Computer Science student learning by building, experimenting and exploring.
+I'm currently building my foundations step by step, learning through coursework, practice and small projects.
 
-**Hanyu Lab** is my personal space to document what I'm learning, share projects and turn ideas into practice.
+## What I'm learning
 
-## CURRENTLY EXPLORING
-
-| Area | Focus |
+| Topic | Status |
 |:---|:---|
-| Programming | C fundamentals |
-| Next step | Java |
-| Core CS | Data structures and algorithms |
-| Practice | Small programs, problem-solving and personal projects |
+| C | Building programming fundamentals |
+| Java | Planned next step |
+| Data structures & algorithms | Upcoming focus |
+| Projects | Learning by making small, practical things |
 
-## THE WORKBENCH
+## What I'm working towards
 
-I believe in learning things well enough to explain them, then applying them in small projects.
+- Strengthening my programming fundamentals.
+- Getting more comfortable solving problems independently.
+- Turning what I learn into practical projects.
+- Exploring different areas of computer science.
 
-This space will grow with my skills — one experiment, one project and one lesson at a time.
+## Beyond coding
 
-## BEYOND THE SCREEN
-
-Music · Hip-Hop · Games · Art · Exploration
+I'm also interested in Hip-Hop, music, games and visual storytelling.
 
 ---
 
-<p align="left">
-  <sub>HANYU LAB. / LEARN IN PUBLIC. BUILD WITH PURPOSE.</sub>
-</p>
+<sub>Learning steadily. Building things. Staying curious.</sub>
 
 </div>
