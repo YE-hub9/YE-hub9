@@ -1,31 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
-  <title id="title">Hanyu — Computer Science Student</title>
-  <desc id="desc">An understated editorial profile banner with warm ivory, charcoal typography and a cobalt accent.</desc>
-  <rect width="1200" height="420" fill="#F5F3ED"/>
-  <rect x="0" y="0" width="12" height="420" fill="#315FAD"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
+  <title id="title">Hanyu Lab — Learn, Build, Explore</title>
+  <desc id="desc">An editorial identity in warm ivory and cobalt blue for Hanyu's personal learning and creative space.</desc>
+  <rect width="1200" height="460" fill="#F5F3ED"/>
+  <rect x="0" y="0" width="18" height="460" fill="#315FAD"/>
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="68" y="54" fill="#62656A" font-size="13" letter-spacing="3">PERSONAL PROFILE</text>
-    <text x="1132" y="54" text-anchor="end" fill="#62656A" font-size="13" letter-spacing="2">COMPUTER SCIENCE STUDENT</text>
-    <line x1="68" y1="76" x2="1132" y2="76" stroke="#D7D4CC" stroke-width="1"/>
-    
-    <text x="64" y="222" fill="#20242B" font-family="Georgia, 'Times New Roman', serif" font-size="132" letter-spacing="-5">Hanyu</text>
-    <rect x="72" y="250" width="42" height="4" fill="#315FAD"/>
-    <text x="72" y="291" fill="#444950" font-size="21" letter-spacing="1.2">Learning computer science, one step at a time.</text>
-    <text x="72" y="329" fill="#777A7D" font-size="14" letter-spacing="1.8">PROGRAMMING  /  PROBLEM SOLVING  /  EXPLORATION</text>
-
-    <line x1="846" y1="118" x2="846" y2="330" stroke="#D7D4CC" stroke-width="1"/>
-    <text x="888" y="144" fill="#315FAD" font-size="12" letter-spacing="2.5">CURRENT NOTES</text>
-    <text x="888" y="190" fill="#252A32" font-family="Georgia, 'Times New Roman', serif" font-size="27">01</text>
-    <text x="936" y="189" fill="#444950" font-size="16" letter-spacing="1">C FUNDAMENTALS</text>
-    <line x1="888" y1="207" x2="1132" y2="207" stroke="#D7D4CC" stroke-width="1"/>
-    <text x="888" y="247" fill="#252A32" font-family="Georgia, 'Times New Roman', serif" font-size="27">02</text>
-    <text x="936" y="246" fill="#444950" font-size="16" letter-spacing="1">JAVA · NEXT</text>
-    <line x1="888" y1="264" x2="1132" y2="264" stroke="#D7D4CC" stroke-width="1"/>
-    <text x="888" y="304" fill="#252A32" font-family="Georgia, 'Times New Roman', serif" font-size="27">03</text>
-    <text x="936" y="303" fill="#444950" font-size="16" letter-spacing="1">ALGORITHMS</text>
-
-    <line x1="68" y1="372" x2="1132" y2="372" stroke="#D7D4CC" stroke-width="1"/>
-    <text x="68" y="397" fill="#777A7D" font-size="12" letter-spacing="2">MUSIC · HIP-HOP · GAMES</text>
-    <text x="1132" y="397" text-anchor="end" fill="#777A7D" font-size="12" letter-spacing="2">2026 — PRESENT</text>
+    <text x="68" y="58" fill="#34383E" font-size="17" letter-spacing="4">HANYU'S PERSONAL SPACE</text>
+    <text x="1130" y="58" text-anchor="end" fill="#77766F" font-size="14" letter-spacing="2">FIELD NOTES / 001</text>
+    <line x1="68" y1="82" x2="1132" y2="82" stroke="#D8D5CC" stroke-width="2"/>
+    <text x="64" y="224" fill="#252A32" font-size="112" font-weight="700" letter-spacing="-7">HANYU</text>
+    <text x="68" y="318" fill="#315FAD" font-size="112" font-weight="700" letter-spacing="-5">LAB.</text>
+    <text x="73" y="372" fill="#555A62" font-size="20" letter-spacing="3">LEARN. BUILD. EXPLORE.</text>
+    <g transform="translate(930 232)">
+      <rect x="-112" y="-112" width="224" height="224" fill="#315FAD"/>
+      <circle cx="0" cy="0" r="76" fill="none" stroke="#F5F3ED" stroke-width="2"/>
+      <circle cx="0" cy="0" r="48" fill="none" stroke="#B8C9E2" stroke-width="1.5"/>
+      <path d="M-112 0H112 M0-112V112 M-79-79L79 79 M79-79L-79 79" fill="none" stroke="#A9BEDD" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="10" fill="#F5F3ED"/>
+      <text x="0" y="150" text-anchor="middle" fill="#555A62" font-size="13" letter-spacing="2">IDEAS INTO PRACTICE</text>
+    </g>
+    <line x1="68" y1="420" x2="1132" y2="420" stroke="#D8D5CC" stroke-width="2"/>
+    <text x="68" y="445" fill="#77766F" font-size="12" letter-spacing="2">COMPUTER SCIENCE · LEARNING IN PUBLIC</text>
+    <text x="1132" y="445" text-anchor="end" fill="#77766F" font-size="12" letter-spacing="2">2026 — PRESENT</text>
   </g>
 </svg>
