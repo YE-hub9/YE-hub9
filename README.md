@@ -1,46 +1,40 @@
 <div align="left">
 
-<img src="assets/editorial-header.svg" alt="YE-hub9 — Learning to build. Building to explore." width="100%" />
+<img src="assets/hanyu-lab-header.svg" alt="Hanyu Lab — Learn. Build. Explore." width="100%" />
 
 <p align="right">
-  <sub>COMPUTER SCIENCE · PERSONAL JOURNAL</sub>
+  <sub>COMPUTER SCIENCE · PERSONAL LEARNING SPACE</sub>
 </p>
 
 ## ABOUT
 
-Hi, I'm YE — a Computer Science student interested in software development, technology, music and games.
+Hi, I'm Hanyu — a Computer Science student learning by building, experimenting and exploring.
 
-I'm building my foundations step by step, learning through coursework, independent practice and small experiments.
+**Hanyu Lab** is my personal space to document what I'm learning, share projects and turn ideas into practice.
 
-## CURRENT FOCUS
+## CURRENTLY EXPLORING
 
-| Area | Direction |
+| Area | Focus |
 |:---|:---|
-| Programming | C — learning the fundamentals |
-| Next up | Java |
-| Computer Science | Data structures and algorithms |
-| Practice | Small exercises and personal projects |
+| Programming | C fundamentals |
+| Next step | Java |
+| Core CS | Data structures and algorithms |
+| Practice | Small programs, problem-solving and personal projects |
 
-## LEARNING JOURNAL
+## THE WORKBENCH
 
-**2026 — Present**
+I believe in learning things well enough to explain them, then applying them in small projects.
 
-- Strengthening my programming fundamentals.
-- Practising problem-solving through code.
-- Turning what I learn into small, understandable projects.
+This space will grow with my skills — one experiment, one project and one lesson at a time.
 
-## SELECTED WORK
+## BEYOND THE SCREEN
 
-Projects will appear here as I complete and document them. I prefer to show work I can explain, improve and learn from.
-
-## BEYOND CODE
-
-Music · Hip-Hop · Games · Exploration
+Music · Hip-Hop · Games · Art · Exploration
 
 ---
 
 <p align="left">
-  <sub>YE-HUB9 / STILL LEARNING. STILL BUILDING.</sub>
+  <sub>HANYU LAB. / LEARN IN PUBLIC. BUILD WITH PURPOSE.</sub>
 </p>
 
 </div>
