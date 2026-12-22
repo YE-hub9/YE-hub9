@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Hanyu — Computer Science</title>
+  <desc id="desc">A restrained dark editorial profile banner with warm ivory typography and a muted burgundy accent.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171719"/>
+      <stop offset="1" stop-color="#202022"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6D252D"/>
+      <stop offset="1" stop-color="#A14A50"/>
+    </linearGradient>
+    <pattern id="grain" width="90" height="90" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="14" r=".55" fill="#E9E2D8" opacity=".16"/>
+      <circle cx="57" cy="61" r=".45" fill="#E9E2D8" opacity=".12"/>
+      <circle cx="78" cy="24" r=".5" fill="#E9E2D8" opacity=".1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#grain)"/>
+  <rect x="0" y="0" width="9" height="420" fill="url(#accent)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="68" y="52" fill="#B9B2A9" font-size="11" letter-spacing="3.2">PERSONAL PROFILE</text>
+    <text x="1132" y="52" fill="#88837D" font-size="11" text-anchor="end" letter-spacing="2.2">COMPUTER SCIENCE STUDENT</text>
+    <line x1="68" y1="72" x2="1132" y2="72" stroke="#49464A" stroke-width="1"/>
+    <text x="58" y="242" fill="#EEE9E1" font-family="Georgia, 'Times New Roman', serif" font-size="174" letter-spacing="-9">HANYU</text>
+    <rect x="73" y="270" width="58" height="4" fill="#914047"/>
+    <text x="73" y="310" fill="#BDB6AD" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-style="italic">Learning by building, one step at a time.</text>
+    <text x="74" y="365" fill="#817B76" font-size="10" letter-spacing="2.5">CODE  /  MUSIC  /  GAMES  /  CURIOSITY</text>
+    <g transform="translate(920 190)">
+      <text x="0" y="-25" fill="#A65A60" font-size="10" letter-spacing="2.8">CURRENT CHAPTER</text>
+      <text x="0" y="32" fill="#E9E3DA" font-family="Georgia, 'Times New Roman', serif" font-size="36">01</text>
+      <text x="57" y="30" fill="#C7C0B7" font-size="13" letter-spacing="1.5">FOUNDATIONS</text>
+      <line x1="0" y1="51" x2="212" y2="51" stroke="#49464A"/>
+      <text x="0" y="99" fill="#E9E3DA" font-family="Georgia, 'Times New Roman', serif" font-size="36">02</text>
+      <text x="57" y="97" fill="#C7C0B7" font-size="13" letter-spacing="1.5">PRACTICE</text>
+      <line x1="0" y1="118" x2="212" y2="118" stroke="#49464A"/>
+      <text x="0" y="166" fill="#E9E3DA" font-family="Georgia, 'Times New Roman', serif" font-size="36">03</text>
+      <text x="57" y="164" fill="#C7C0B7" font-size="13" letter-spacing="1.5">PROJECTS TO COME</text>
+    </g>
+    <text x="1132" y="386" fill="#A65A60" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" text-anchor="end">A work in progress.</text>
+  </g>
+</svg>
